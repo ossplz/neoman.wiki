@@ -1,3 +1,9 @@
+## Contents
+
+- [Folder structure overview](#folder-structure-overview)
+- [Overview of template.json](#overview-of-templatejson)
+- [Comprehensive list of first-level fields](#comprehensive-list-of-first-level-fields)
+
 ## Folder structure overview
 
 All of Neoman's configuration resides within a single folder called .template.config. It's organized as follows:
