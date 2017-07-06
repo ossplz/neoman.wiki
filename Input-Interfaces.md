@@ -9,7 +9,10 @@ Neoman supports three interface types--`prompt`, `browser`, and custom--via the 
 
 ```json
 "inputConfig": {
-  "defaultInterface": { "type": "browser", "customPage": "path/within/.template.config" },
+  "defaultInterface": {
+    "type": "browser",
+    "customPage": "path/within/.template.config"
+  },
   "define": { "#": "..." }
 }
 ```
