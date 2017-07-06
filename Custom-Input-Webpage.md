@@ -31,6 +31,7 @@ The following demonstrates a minimum working browser input page. It's pretty bor
     <body>
         Some witty preface.
         <div id="questions-section">
+            <!-- populated by default.js -->
         </div>
         <button type='button' id="submit">Submit</button>
     </body>
