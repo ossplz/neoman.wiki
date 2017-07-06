@@ -1,3 +1,11 @@
+## Contents
+
+- [Prompt](#prompt)
+  * [Prompt Options](#prompt-options)
+- [Browser](#browser)
+  * [Browser Options](#browser-options)
+- [Custom](#custom)
+
 Neoman supports three interface types--`prompt`, `browser`, and custom--via the `defaultInterface` attribute. "Custom" must be specified as an object, since it has required options, but the others can be simple strings.
 
 ```json
