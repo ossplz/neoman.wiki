@@ -1,4 +1,4 @@
-The `template.json` file is the heart of a Neoman template. It specifies which files to include in the template, and how to transform them (internally and path-wise). It specifies how and what user input to gather, and how to use the input in transformations.
+The `template.json` file is the heart of a Neoman template. It lies at the root of the `.template.config/` folder. It specifies which files to include in the template, and how to transform them (internally and path-wise). It specifies how and what user input to gather, and how to use the input in transformations. It specifies which, if any, plugins to use for different file types.
 
 ## Overview
 
@@ -22,7 +22,8 @@ Here is a simple example:
     ],
 
     "#": "Really, you don't need 'files' if you want the 'replace' section to apply to all files",
-    "files": ["**/*.ts"]
+    "files": ["**/*.ts"],
+    "ignore": ["**/crusty_file.bin"]
 }
 ```
 
