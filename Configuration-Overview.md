@@ -2,7 +2,7 @@
 
 All of Neoman's configuration resides within a single folder called .template.config. It's organized as follows:
 
-* / [root]
+* .template.config/
   * handlers/ (optional)
     * myInputHandler.js
     * myReplaceHandler.js
