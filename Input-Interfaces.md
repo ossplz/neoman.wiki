@@ -42,7 +42,7 @@ The `browser` parameter will result in launching an Express.js web server and a 
   "defaultInterface": {
      "type": "browser",
      "customPage": "my/subpath/and/page.html",
-     "preferredBrowsers": ['chrome', 'firefox', "... more fallbacks"]
+     "preferredBrowsers": ["chrome", "firefox", "... more fallbacks"]
   },
   "define": { "#": "..." }
 }
