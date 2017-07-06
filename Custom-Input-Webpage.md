@@ -1,4 +1,4 @@
-When using the `browser` [input interface](Input-Interfaces#browser) type, you have the option to supply a `customPage` option. It should be a path relative to `.template.config/` ending in a .html file.
+When using the `browser` [input interface](Input-Interfaces#browser) type, you have the option to supply a `customPage` option. It should be a path relative to `.template.config/` and end in a [something].html file.
 
 ```json
 "inputConfig": {
