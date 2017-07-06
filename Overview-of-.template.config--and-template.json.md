@@ -1,0 +1,46 @@
+## Folder structure overview
+
+All of Neoman's configuration resides within a single folder called .template.config. It's organized as follows:
+
+* / [root]
+  * handlers/ (optional)
+    * myInputHandler.js
+    * myReplaceHandler.js
+  * template.json (required)
+
+It's fine to have other folders, as needed. For example, you might also have a folder called "web" to store resources for custom browser-based user input.
+
+## Overview of template.json
+The `template.json` file is the heart of a Neoman template. It lies at the root of the `.template.config/` folder. It specifies which files to include in the template, and how to transform them (internally and path-wise). It specifies how and what user input to gather, and how to use the input in transformations. It specifies which, if any, plugins to use for different file types.
+
+Here is a simple example:
+
+```
+{
+    "name": "My Project",
+    "description": "My useful project will lead many to triumph.",
+    "author": "Noh Body",
+    "identity": "myproj",
+
+    "inputConfig": {
+        "define": {
+            "namespace": "What will the root namespace of your project be?"
+        }
+    },
+
+    "replace": [
+        { "replace": "my.project.namespace", "with": "{{namespace}}" }
+    ],
+
+    "#": "Really, you don't need 'files' if you want the 'replace' section to apply to all files",
+    "files": ["**/*.ts"],
+    "ignore": ["**/crusty_file.bin"]
+}
+```
+
+Note that comments may appear anywhere in the file except in arrays, and they must be valid JSON. They take the form `"#": "your comment"` in order to stick to the JSON specification. Use arrays to make multi-line comments: `"#": [ "comments" ]`.
+
+## Comprehensive list of first-level fields
+
+[name, description, author, url, classifications, tags](informational-fields), [identity, shortName](#commandline-identifiers), [inputConfig](input-config-section), [replace](replace-section), [filesystemTransforms](filesystem-transforms-section), [files, ignore](files-and-ignore-globs), [configurations](configurations-section).
+
