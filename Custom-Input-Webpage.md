@@ -1,5 +1,6 @@
 When using the `browser` [input interface](Input-Interfaces#browser) type, you have the option to supply a `customPage` option. It should be a path relative to `.template.config/` ending in a .html file.
 
+```json
 "inputConfig": {
   "defaultInterface": {
      "type": "browser",
@@ -7,6 +8,7 @@ When using the `browser` [input interface](Input-Interfaces#browser) type, you h
   },
   "define": { "#": "..." }
 }
+```
 
 Your page can use Neoman resources to build its input interface, or you start from scratch. Neoman only requires three things of it:
 
