@@ -7,5 +7,5 @@
   - [Replacement Definitions](Replacement-Definitions)
   - [File Filter Globs](File-Filter-Globs)
   - [File System Transforms](File-System-Transforms)
-  - [Plugin Configuration](Plugin Configuration)
+  - [Plugin Configuration](Plugin-Configuration)
 * [Plugins](Plugins)
