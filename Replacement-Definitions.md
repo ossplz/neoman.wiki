@@ -36,7 +36,8 @@ And each can specify file globs to which it does and does not apply:
 Or rely on configurations (which can also specify file globs):
 
 ```json
-       { "replace": "h1>span.title",
+       {
+         "replace": "h1>span.title",
          "with": "{{title}}",
          "configuration": "xml",
          "params": { "type": "text" }
@@ -47,7 +48,7 @@ The only required fields in an object replace definition (as opposed to a regex 
 
 ## Specification
 
-In the root of your `template.json`, you can have:
+In the root of your `template.json`, the `replace` section should conform to `ReplacementsDefinition`:
 
 ```typescript
 export interface ITemplate {
