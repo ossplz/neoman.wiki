@@ -6,6 +6,5 @@
 |----------|------------------|---------|--------|----------------------|--------------------------
 | [any]    | simple (built-in)| 0.1.0   | stable | Yes                  | Use option `simple: true`
 | [any]    | regex (built-in) | 0.1.0   | stable | Yes                  | 
-| HTML     | xml              | 0.1.0   | usable | No                   |
-| XML      | xml              | 0.1.0   | usable | No                   |
+| HTML, XML| xml              | 0.1.0   | usable | No                   |
 | JSON     | json             | 0.1.0   | usable | Yes                  |
