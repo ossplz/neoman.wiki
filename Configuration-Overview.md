@@ -48,5 +48,5 @@ Note that comments may appear anywhere in the file except in arrays, and they mu
 
 ## Comprehensive list of first-level fields
 
-[name, description, author, url, classifications, tags](informational-fields), [identity, shortName](#commandline-identifiers), [inputConfig](input-config-section), [replace](replace-section), [filesystemTransforms](filesystem-transforms-section), [files, ignore](files-and-ignore-globs), [configurations](configurations-section).
+[name, description, author, url, classifications, tags](informational-fields), [identity, shortName](#commandline-identifiers), [inputConfig](input-config-section), [transform](transform-section), [filesystemTransform](file-system-transforms), [files, ignore](files-and-ignore-globs), [configurations](configurations-section).
 

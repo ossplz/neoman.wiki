@@ -12,9 +12,9 @@ When using the `browser` [input interface](Input-Interfaces#browser) type, you h
 
 Your page can use Neoman resources to build its input interface, or you start from scratch. Neoman only requires three things of it:
 
-1. It must work and be bug-free. Any Javascript must not crash.
-2. It must load the [scripts/neoman.js](localhost:3638) file, since this establishes state-sharing via WebSockets ("has the page closed", etc).
-3. It must POST a JSON object to the "/" endpoint on localhost:3638. The root keys in that object will serve as the answer dictionary for the template engine. The request type should be `application/json`.
+1. It must work and be bug-free. Any Javascript must not crash. If it does, this could disrupt state-sharing via WebSockets ("has the page closed", etc).
+2. It must load the [scripts/neoman.js](localhost:3638) file, since this establishes the aforementioned state-sharing.
+3. It must POST a JSON object to the "/" (root) endpoint on localhost:3638. The top-level keys in that object will serve as the answer dictionary for the template engine. The request type should be `application/json`.
 
 ## Simple example
 
@@ -37,6 +37,8 @@ The following demonstrates a minimum working browser input page. It's pretty bor
     </body>
 </html>
 ```
+
+Again, you don't have to use `scripts/default.js`, but `scripts/neoman.js` and its jquery dependency are required.
 
 ## Loading questions
 
