@@ -1,4 +1,6 @@
-Welcome to the neoman wiki!
+1. [What is Neoman?](#what-is-neoman-)
+2. [Why does Seperation-of-Concerns matter?](#why-does-seperation-of-concerns-matter-)
+3. [But, why template at all?](#but--why-template-at-all-)
 
 ## What is Neoman?
 
