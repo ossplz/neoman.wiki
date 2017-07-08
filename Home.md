@@ -7,16 +7,11 @@ cycles, testability (no code broken by the template-making process), and therefo
 
 ## Why does Seperation-of-Concerns matter?
 
-From the perspective of a template engine, a violation of SoC might require altering the project's source and adding PHP-like `<% ... %>` tokens. This practice breaks your project, and results in a tedious development and maintenance cycle wherein you have to run your template, modify and test it, then re-add the `<% ... %>` tags or other decorators.
+From the perspective of a template engine, a violation of SoC might require altering the project's source and littering it with template engine-specific markup. For example, you might have to add PHP-like `<% ... %>` tokens wherever you want to insert user input. This practice breaks your project, and results in a tedious development and maintenance cycle wherein you have to run your template, modify the output, test it, then re-add the `<% ... %>` tags or other decorators. Essentially, you have to remake the template each time you want to change it.
 
-With Neoman, your template development resources should all reside within a .template.config/ folder, not scattered throughout your project. Token substitution instead uses regular expressions and language-specific parsers.
+With Neoman, your template configuration resources all reside within a .template.config/ folder, not scattered throughout your project's source code. Token substitution instead uses regular expressions and language-specific parsers.
 
 ## But, why template at all?
 
-A developer will often find themself creating the same redundant project structures, project after project, or even within the same project. Such projects might have minor differences, such as namespace and project names, certain variable or configuration presets, or even small differences in the way files are organized. Neoman helps you create drop-in template definitions that can manage these differences. It does so unobtrusively--**there's no need to modify an existing project's source code to turn it into a template.**
-
-#### 
-
-To Do
-- Plugins section. Show how to do export in typescript. Naming conventions. Link to html repo. Explain "params" param, baseParams, and pluginConfig. How do plugins fit into the transform flow WRT handlers, regexes, user inputs?
+A developer will often find themself creating the same redundant project structures, project after project, or even within the same project. Such projects might have minor differences, such as namespace and project names, certain variable or configuration presets, or even small differences in the way files are organized. Neoman helps you create drop-in template definitions that can manage these differences. It does so unobtrusively so **there's no need to modify a project's source code to turn it into a template.**
 
