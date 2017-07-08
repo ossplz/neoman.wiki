@@ -56,7 +56,7 @@ The `browser` parameter will result in launching an Express.js web server and a 
 }
 ```
 
-For information on how to create a custom input page, please see [[Custom Input Webpage]].
+For information on how to create a custom input page, please see [[Custom Webpage]].
 
 ## Custom
 
