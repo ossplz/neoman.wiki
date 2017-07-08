@@ -61,11 +61,11 @@ export interface ITemplate {
 Where `ReplacementsDefinition` is defined as:
 
 ```typescript
-export type ReplacementsDefinition = string | IReplacementDefinition | IReplacementDefinition[];
+export type ReplacementsDefinition = string | IReplacementDefinition | (string | IReplacementDefinition)[];
 
 export interface IReplacementDefinition extends IReplacementFilter {
     section?: IReplacementFilter;
-    replace: (string | IReplacementDefinition)[];
+    replace: string;
     with: string | IWithDefinition;
     simple?: boolean;
     regexFlags?: string;
