@@ -10,7 +10,7 @@ Here is an example:
 ```json
     "pathTransform": [
         "/myfile.(\\d{4})-(\\d{2})-(\\d{2}).txt/yourfile\\1\\2\\3.txt/i",
-        { "subject": "(.*\\)index\.htm", "with": "\\1index.html", "ignore": [ "**/temp/**" ] },
+        { "subject": "(.*\\)index\\.htm", "with": "\\1index.html", "ignore": [ "**/temp/**" ] },
         { "subject": ".*", "with": { "handler": "unsimpleTransformScript" } },
         { "subject": "(.*\\.txt)", "with": "\\1.bak", "configuration": "myconfig", "params": {} }
     ],
