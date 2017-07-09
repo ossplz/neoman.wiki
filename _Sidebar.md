@@ -3,7 +3,7 @@
 * [Configuration Overview](Configuration-Overview)
   - [Informational Fields](Informational-Fields)
   - [Input Interfaces](Input-Interfaces)
-    - [Custom Webpage Input](Custom-Webpage)
+    - [Custom Webpage](Custom-Webpage)
   - [Replacement Definitions](Replacement-Definitions)
   - [File Filter Globs](File-Filter-Globs)
   - [File System Transforms](File-System-Transforms)
