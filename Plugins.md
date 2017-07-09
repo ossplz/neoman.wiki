@@ -1,3 +1,9 @@
+- [Overview of Known Plugins](#overview-of-known-plugins)
+  * [Installation](#installation)
+  * [Text substitution plugins](#text-substitution-plugins)
+- [Configuration](#configuration)
+- [Development](#development)
+
 ## Overview of Known Plugins
 
 ### Installation
@@ -19,3 +25,11 @@ npm install -g neoman-plugin-[Plugin Name]
 
 [1]: https://github.com/cdibbs/neoman-plugin-xml
 [2]: https://github.com/cdibbs/neoman-plugin-json
+
+## Configuration
+
+For information on how to configure a plugin in your `template.json`, please see [Plugin Configuration](Plugin-Configuration).
+
+## Development
+
+Please take a look at existing plugins, for now. We will try to provide more information as this project evolves.

@@ -1,17 +1,22 @@
-Welcome to the neoman wiki!
+- [What is Neoman?](#what-is-neoman-)
+- [Why does Seperation-of-Concerns matter?](#why-does-seperation-of-concerns-matter-)
+- [But, why template at all?](#but--why-template-at-all-)
+- [Okay, I want to tinker and try this out!](#okay--i-want-to-tinker-and-try-this-out-)
 
 ## What is Neoman?
 
-In short, Neoman is an unobtrusive templating engine that follows the Seperation-of-Concerns (SoC) principle of software engineering, facilitating fast template development
-cycles, testability (no code broken by the template-making process), and therefore more resilient templates.
+In short, Neoman is an unobtrusive, stack-independent templating engine that follows the Seperation-of-Concerns (SoC) principle of software engineering, facilitating fast template development cycles, testability (no code broken by the template-making process), and therefore more resilient templates.
 
 ## Why does Seperation-of-Concerns matter?
 
-From the perspective of a template engine, a violation of SoC might require altering the project's source and littering it with template engine-specific markup. For example, you might have to add PHP-like `<% ... %>` tokens wherever you want to insert user input. This practice breaks your project, and results in a tedious development and maintenance cycle wherein you have to run your template, modify the output, test it, then re-add the `<% ... %>` tags or other decorators. Essentially, you have to remake the template each time you want to change it.
+From the perspective of a template engine, a violation of SoC might require altering the project's source and littering it with template-engine-specific markup. For example, you might have to add PHP-like `<% ... %>` tokens wherever you want to insert user input. This practice breaks your project, and results in tedious development and maintenance cycles wherein you have to run your template, modify the output, test it, then re-add the `<% ... %>` tags or other decorators. Essentially, you have to remake the template each time you want to change it.
 
-With Neoman, your template configuration resources all reside within a .template.config/ folder, not scattered throughout your project's source code. Token substitution instead uses regular expressions and language-specific parsers.
+With Neoman, your template configuration resides entirely within a .template.config/ folder, not scattered throughout your project's source code. Token substitution instead uses regular expressions and language-specific parsers.
 
 ## But, why template at all?
 
-A developer will often find themself creating the same redundant project structures, project after project, or even within the same project. Such projects might have minor differences, such as namespace and project names, certain variable or configuration presets, or even small differences in the way files are organized. Neoman helps you create drop-in template definitions that can manage these differences. It does so unobtrusively so **there's no need to modify a project's source code to turn it into a template.**
+A developer will often find themself creating the same, redundant project structures, project after project, or even within the same project. Such projects might have minor differences, such as namespace and project names, certain variable or configuration presets, or even small differences in the way files are organized. Neoman helps you create drop-in template definitions that can manage these differences. It does so unobtrusively so **there's no need to modify a project's source code to turn it into a template.**
 
+## Okay, I want to tinker and try this out!
+
+Great! Please review our [Getting Started](Getting-Started) section, as well as the [Configuration Overview](Configuration-Overview) section for a general idea of how to begin.

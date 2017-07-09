@@ -23,10 +23,10 @@ Here is a simple example:
 
 ```
 {
-    "name": "My Project",
-    "description": "My useful project will lead many to triumph.",
+    "name": "My Project Template",
+    "description": "My useful project template will lead many to triumph.",
     "author": "Noh Body",
-    "identity": "myproj",
+    "identity": "myprojtmp",
 
     "inputConfig": {
         "define": {
@@ -38,13 +38,13 @@ Here is a simple example:
         { "subject": "my.project.namespace", "with": "{{namespace}}" }
     ],
 
-    "#": "Really, you don't need 'files' if you want the 'replace' section to apply to all files",
+    "#": "Really, you don't need 'files' or 'ignore' if you want the 'transform' section to apply to all files",
     "files": ["**/*.ts"],
     "ignore": ["**/crusty_file.bin"]
 }
 ```
 
-Note that comments may appear anywhere in the file except in arrays, and they must be valid JSON. They take the form `"#": "your comment"` in order to stick to the JSON specification. Use arrays to make multi-line comments: `"#": [ "comments" ]`.
+Note that comments may appear anywhere in the file but they must be valid JSON. They take the form `"#": "your comment"` in order to stick to the JSON specification. Use arrays to make multi-line comments: `"#": [ "comments" ]`.
 
 ## Comprehensive list of first-level fields
 
