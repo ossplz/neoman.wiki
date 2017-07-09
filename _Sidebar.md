@@ -6,6 +6,6 @@
     - [Custom Webpage](Custom-Webpage)
   - [Replacement Definitions](Replacement-Definitions)
   - [File Filter Globs](File-Filter-Globs)
-  - [File System Transforms](File-System-Transforms)
+  - [Path Transforms](Path-Transforms)
   - [Plugin Configuration](Plugin-Configuration)
 * [Plugins](Plugins)
