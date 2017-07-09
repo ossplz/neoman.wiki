@@ -4,7 +4,7 @@
   - [Informational Fields](Informational-Fields)
   - [Input Interfaces](Input-Interfaces)
     - [Custom Webpage](Custom-Webpage)
-  - [Replacement Definitions](Replacement-Definitions)
+  - [Transform Definitions](Transform-Definitions)
   - [File Filter Globs](File-Filter-Globs)
   - [Path Transforms](Path-Transforms)
   - [Plugin Configuration](Plugin-Configuration)
