@@ -19,7 +19,7 @@ Neoman supports three interface types--`prompt`, `browser`, and custom--via the 
 "inputConfig": {
   "defaultInterface": {
     "type": "browser",
-    "customPage": "path/within/.template.config"
+    "customPage": "path/within/.neoman.config"
   },
   "define": { "#": "..." }
 }
@@ -60,7 +60,7 @@ For information on how to create a custom input page, please see [[Custom Webpag
 
 ## Custom
 
-Supplying a `custom` object will load a script from the `.template.config/handlers/` folder. Neoman will call the handler with the entire `inputConfig` object, so its up to you whether to use the `define` section.
+Supplying a `custom` object will load a script from the `.neoman.config/handlers/` folder. Neoman will call the handler with the entire `inputConfig` object, so its up to you whether to use the `define` section.
 
 ```json
 "inputConfig": {

@@ -6,9 +6,9 @@
 
 ## Folder structure overview
 
-All of Neoman's configuration resides within a single folder called .template.config. It's organized as follows:
+All of Neoman's configuration resides within a single folder called .neoman.config. It's organized as follows:
 
-* .template.config/
+* .neoman.config/
   * handlers/ (optional)
     * myInputHandler.js
     * myReplaceHandler.js
@@ -17,7 +17,7 @@ All of Neoman's configuration resides within a single folder called .template.co
 It's also fine to have other folders, as needed. For example, you might also have a folder called "web" to store resources for customizing browser-based user input.
 
 ## Overview of template.json
-The `template.json` file is the heart of a Neoman template. It lies at the root of the `.template.config/` folder. It specifies which files to include in the template, and how to transform them (internally and path-wise). It specifies how and what user input to gather, and how to use the input in transformations. It specifies which, if any, plugins to use for different file types.
+The `template.json` file is the heart of a Neoman template. It lies at the root of the `.neoman.config/` folder. It specifies which files to include in the template, and how to transform them (internally and path-wise). It specifies how and what user input to gather, and how to use the input in transformations. It specifies which, if any, plugins to use for different file types.
 
 Here is a simple example:
 
