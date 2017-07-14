@@ -13,6 +13,14 @@ From the perspective of a template engine, a violation of SoC might require alte
 
 With Neoman, your template configuration resides entirely within a .neoman.config/ folder, not scattered throughout your project's source code. Token substitution instead uses regular expressions and language-specific parsers.
 
+**Note:** This is not to say you can't add `<% ... %>` tokens, if you want. In some cases, that might make sense. If you do, just add a rule like the following to your `transform` section:
+
+```json
+"transform": [
+   { "subject": "<% MY_TOKEN %>", "with": "{{myUserInput}}", "simple": true }
+]
+```
+
 ## But, why template at all?
 
 A developer will often find themself creating the same, redundant project structures, project after project, or even within the same project. Such projects might have minor differences, such as namespace and project names, certain variable or configuration presets, or even small differences in the way files are organized. Neoman helps you create drop-in template definitions that can manage these differences. It does so unobtrusively so **there's no need to modify a project's source code to turn it into a template.**
