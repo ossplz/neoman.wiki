@@ -37,7 +37,7 @@ The above regular expression transform can also be specified in string-form"
 
 ### Simple Transforms
 
-If you specify `"simple": true` on your transform, then the `subject` field will not be interpreted, at all. Instead, Neoman will search for it as a simple string, and will only do the first level of interpolation on the `with` field (i.e., the double-curly-bracked `{{key}}` input interpolation).
+If you specify `"configuration": "simple"` on your transform, then the `subject` field will not be interpreted, at all. Instead, Neoman will search for it as a simple string, and will only do the first level of interpolation on the `with` field (i.e., the double-curly-bracketed input interpolation).
 
 For example, `"subject": ".*"` will match only the literal string comprised of a period followed by an asterisk.
 
@@ -81,7 +81,7 @@ It can also be an array of a mixture of these, to be applied in order:
        "/my.template.namespace/{{userInputNamespace}}/i",
        { "subject": "weird.*", "with": { "handler": "myhandler" } },
        { "subject": "r[Ee]g[Ee]*x", "with": "Reggie!" },
-       { "subject": "non-regex", "with": "a new token", "simple": true }
+       { "subject": "non-regex", "with": "a new token", "configuration": "simple" }
    ]
 ```
 
@@ -125,7 +125,6 @@ export interface ITransformDefinition extends IReplacementFilter {
     section?: IReplacementFilter;
     subject: string;
     with: string | IWithDefinition;
-    simple?: boolean;
     regexFlags?: string;
     params?: any;
 }
