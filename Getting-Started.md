@@ -2,10 +2,14 @@
 
 ## Installing and Running
 
-Neoman is designed to run as a global NPM package. 
+Neoman is designed to run as a global NPM package. We're still in active development, though, so please install from source, for now.
 
 ```
-npm install -g neoman
+git clone https://github.com/cdibbs/neoman.git
+cd neoman
+npm install
+npm run build
+npm link
 neoman help
 neoman setdir /path/to/my/templates
 ```
