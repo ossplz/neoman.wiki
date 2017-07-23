@@ -9,8 +9,8 @@
 Neoman accepts file filter globs in multiple places, in the configuration file. They always have the same format:
 
 ```json
-    files: [ '**/+(*.ts|*.js)' ],
-    ignore: [ '**/*.swp', 'node_modules', '.git' ]
+    files: [ "**/+(*.ts|*.js)" ],
+    ignore: [ "**/*.swp", "node_modules", ".git" ]
 ```
 
 Within an individual application of `files` and `ignore`, only files identified by the `files` globs are included, but `ignore` can further constrain these. Think of it like a set subtraction: files - ignore = operational set.
@@ -49,7 +49,7 @@ If you specify a files glob, only those files will be included, minus any specif
 Here is an example for a nodejs project:
 
 ```json
-    files: [ '**/+(*.ts|*.js)' ],
-    ignore: [ '**/*.swp', 'node_modules', '.git' ]
+    files: [ "**/+(*.ts|*.js)" ],
+    ignore: [ "**/*.swp", "node_modules", ".git" ]
 ```
 
