@@ -9,7 +9,9 @@ In short, Neoman is an unobtrusive, stack-independent templating engine that fol
 
 ## Why does Seperation-of-Concerns matter?
 
-From the perspective of a template engine, a violation of SoC might require altering the project's source and littering it with template-engine-specific markup. For example, you might have to add PHP-like `<% ... %>` tokens wherever you want to insert user input. This practice breaks your project, and results in tedious development and maintenance cycles wherein you have to run your template, modify the output, test it, then re-add the `<% ... %>` tags or other decorators. Essentially, you have to remake the template each time you want to change it.
+From the perspective of a template engine, a violation of SoC might require altering the project's source and littering it with template-engine-specific markup. For example, you might have to add PHP-like `<% ... %>` tokens wherever you want to insert user input. This practice breaks your project, and results in tedious development and maintenance cycles in which you have to run your template, modify the output, test it, then re-add the `<%` `%>` tags or other decorators. 
+
+Essentially, you have to remake the template each time you want to change it.
 
 With Neoman, your template configuration resides entirely within a .neoman.config/ folder, not scattered throughout your project's source code. Token substitution instead uses regular expressions and language-specific parsers.
 
