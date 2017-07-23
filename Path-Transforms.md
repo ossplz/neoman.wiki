@@ -12,11 +12,11 @@ Here is an example:
         "/myfile.(\\d{4})-(\\d{2})-(\\d{2}).txt/yourfile\\1\\2\\3.txt/i",
         { "subject": "(.*\\)index\\.htm", "with": "\\1index.html", "ignore": [ "**/temp/**" ] },
         { "subject": ".*", "with": { "handler": "unsimpleTransformScript" } },
-        { "subject": "(.*\\.txt)", "with": "\\1.bak", "configuration": "myconfig", "params": {} }
+        { "subject": "(.*\\.txt)", "with": "\\1.bak", "using": "myconfig", "params": {} }
     ],
 ```
 
-As you can see, elements in the `pathTransform` array can be either an object, or a string defining a javascript-compatible regular expression replace.
+As you can see, elements in the `pathTransform` array can be either an object, or a string defining a two-part javascript-compatible regular expression.
 
 In the case of objects, `subject` fields are always regular expressions (unless using a [configuration](Plugin-Configuration) whose plugin interprets it differently). `With` fields always define either a replacement string based on grouping references to the subject regexp, or they define a handler that will return a replacement value.
 

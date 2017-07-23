@@ -8,22 +8,22 @@ The plugin configuration section with the top-level key `configurations` provide
         "#": "Configuration keys should be short but descriptive. ",
         "xml": {
             "files": ["**/config.xml"],
-            "parserPlugin": "xml"
+            "plugin": "xml"
         },
         "html": {
             "files": ["**/*.html"],
-            "parserPlugin": "xml"
+            "plugin": "xml"
         },
         "json": {
             "files": ["**/*.json"],
-            "parserPlugin": "json"
+            "plugin": "json"
         }
     }
 ```
 
-The `xml`, `html`, and `json` keys in the above example can then be referenced within the `transform` rules of your configuration using the `configuration` option in those rules.
+The `xml`, `html`, and `json` keys in the above example can then be referenced within the `transform` rules of your `template.json` with the `using` option in those rules.
 
-Additionally, you can omit the `parserPlugin` field and use configuration sections to organize unwieldy globs:
+Additionally, you can omit the `plugin` field and use configuration sections to organize unwieldy globs:
 
 ```
     "configurations": {

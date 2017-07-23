@@ -28,7 +28,7 @@ Here is a simple example:
     "author": "Noh Body",
     "identity": "myprojtmp",
 
-    "inputConfig": {
+    "input": {
         "define": {
             "namespace": "What will the root namespace of your project be?"
         }
@@ -48,5 +48,5 @@ Note that comments may appear anywhere in the file but they must be valid JSON. 
 
 ## Comprehensive list of first-level fields
 
-[name, description, author, url, classifications, tags](informational-fields), [identity, shortName](#commandline-identifiers), [inputConfig](input-config-section), [transform](transform-section), [filesystemTransform](file-system-transforms), [files, ignore](files-and-ignore-globs), [configurations](configurations-section).
+[name, description, author, url, classifications, tags](informational-fields), [identity, shortName](#commandline-identifiers), [input](input-config-section), [transform](transform-section), [pathTransform](path-transform), [files, ignore](files-and-ignore-globs), [configurations](configurations-section).
 

@@ -6,18 +6,18 @@
   * [Browser Options](#browser-options)
 - [Custom](#custom)
 
-Neoman supports three interface types--`prompt`, `browser`, and custom--via the `defaultInterface` attribute. "Custom" must be specified as an object, since it has required options, but the others can be simple strings.
+Neoman supports three interface types--`prompt`, `browser`, and custom--via the `use` attribute. "Custom" must be specified as an object, since it has required options, but the others can be simple strings.
 
 ```json
-"inputConfig": {
-  "defaultInterface": "prompt",
+"input": {
+  "use": "prompt",
   "define": { "#": "..." }
 }
 ```
 
 ```json
-"inputConfig": {
-  "defaultInterface": {
+"input": {
+  "use": {
     "type": "browser",
     "customPage": "path/within/.neoman.config"
   },
@@ -27,12 +27,12 @@ Neoman supports three interface types--`prompt`, `browser`, and custom--via the 
 
 ## Prompt
 
-As a console tool, Neoman of course defaults to "prompt" which asks questions via stdin on the console. This is the fallback interface, if the `defaultInterface` is not specified, or if either `browser` or `custom` fail in some way.
+As a console tool, Neoman of course defaults to "prompt" which asks questions via stdin on the console. This is the fallback interface, if the `use` is not specified, or if either `browser` or `custom` fail in some way.
 
 ### Prompt Options
 ```json
-"inputConfig": {
-  "defaultInterface": {
+"input": {
+  "use": {
      "type": "prompt",
      "#": "TODO ???"
   },
@@ -46,8 +46,8 @@ The `browser` parameter will result in launching an Express.js web server and a 
 
 ### Browser Options
 ```json
-"inputConfig": {
-  "defaultInterface": {
+"input": {
+  "use": {
      "type": "browser",
      "customPage": "my/subpath/and/page.html",
      "preferredBrowsers": ["chrome", "firefox", "... more fallbacks"]
@@ -60,11 +60,11 @@ For information on how to create a custom input page, please see [[Custom Webpag
 
 ## Custom
 
-Supplying a `custom` object will load a script from the `.neoman.config/handlers/` folder. Neoman will call the handler with the entire `inputConfig` object, so its up to you whether to use the `define` section.
+Supplying a `custom` object will load a script from the `.neoman.config/handlers/` folder. Neoman will call the handler with the entire `input` object, so its up to you whether to use the `define` section.
 
 ```json
-"inputConfig": {
-  "defaultInterface": {
+"input": {
+  "use": {
      "type": "custom",
      "handler": "my/subpath/to/handler.js"
   },
