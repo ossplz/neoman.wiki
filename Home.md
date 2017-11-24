@@ -1,5 +1,5 @@
 - [What is Neoman?](#what-is-neoman-)
-- [Why does Seperation-of-Concerns matter?](#why-does-seperation-of-concerns-matter-)
+- [Why do you exist? Why should I use Neoman instead of an existing solution?](#why-do-you-exist-why-should-i-use-neoman-instead-of-an-existing-solution)
 - [But, why template at all?](#but--why-template-at-all-)
 - [Okay, I want to tinker and try this out!](#okay--i-want-to-tinker-and-try-this-out-)
 
