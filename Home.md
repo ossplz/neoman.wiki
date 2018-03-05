@@ -9,7 +9,7 @@ Neoman is a project template engine that stays out of your way. It takes a high-
 
 More precisely, Neoman follows the [Seperation of Concerns (SoC)][1] principle of software engineering. By keeping your code free of engine-specific markup, you achieve faster and more pain-free project template development cycles, better testability (no code gets broken by the template-making process), and therefore more resilient templates.
 
-## Why do you exist? Why should I use Neoman instead of an existing solution?
+## How is Neoman different?
 
 Many existing project generators violate the Separation of Concerns principle when they require altering a project's source code and littering it with engine-specific markup. For example, you might have to add PHP-like `<% ... %>` tokens wherever you want to insert user input. This practice breaks your project, and results in tedious development and maintenance cycles in which you have to run your template, modify the output, test it, then re-add the `<%` `%>` tags or other decorators. 
 
